@@ -1,1 +1,1 @@
-# tram-news-ticker
+# news-ticker
